@@ -9,7 +9,7 @@ Given 1->2, return the node with value 1.
 
 ## Code
 #### C++
-```Python
+```C++
 /**
  * Definition of ListNode
  * class ListNode {
@@ -45,7 +45,7 @@ public:
 ```
 
 #### Python
-```C++
+```Python
 """
 Definition of ListNode
 class ListNode(object):
