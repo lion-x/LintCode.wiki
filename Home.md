@@ -6,4 +6,5 @@ Welcome to the LintCode wiki!
 * [中等（Medium）](https://github.com/lion-x/LintCode/wiki/%E4%B8%AD%E7%AD%89%EF%BC%88Medium%EF%BC%89)
 * [困难（Hard）](https://github.com/lion-x/LintCode/wiki/%E5%9B%B0%E9%9A%BE%EF%BC%88Hard%EF%BC%89)
 * [超难（Super）](https://github.com/lion-x/LintCode/wiki/%E8%B6%85%E9%9A%BE%EF%BC%88Super%EF%BC%89)
+
 ## 知识点
